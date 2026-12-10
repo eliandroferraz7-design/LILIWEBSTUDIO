@@ -83,7 +83,7 @@ p{margin:0}
 
 /* Herói */
 .hero{position:relative;padding-block:56px 36px;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 78% 30%,var(--glow),transparent 46%),radial-gradient(color-mix(in srgb,var(--ink) 11%,transparent) 1px,transparent 1.5px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at var(--gx,78%) var(--gy,30%),var(--glow),transparent 46%),radial-gradient(color-mix(in srgb,var(--ink) 11%,transparent) 1px,transparent 1.5px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .hero h1{font-size:clamp(3.2rem,9.5vw,5.6rem);font-weight:800;margin:20px 0 20px;line-height:.94}
 .mark{font-style:normal;color:var(--lilac);background:linear-gradient(var(--yellow),var(--yellow)) 0 92%/0% .24em no-repeat;animation:mark 1s .5s cubic-bezier(.6,0,.2,1) forwards;padding-inline:.04em}
@@ -382,6 +382,17 @@ footer a:hover{color:var(--lilac)}
 .js-rv .rv.in{opacity:1;transform:none}
 .top .wrap{transition:min-height .25s}
 .top.scrolled .wrap{min-height:54px}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em 0 .1em;margin:-.12em 0 -.1em}
+.w>span{display:inline-block;transform:translateY(115%);animation:wup .85s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.12s + var(--i)*.07s)}
+@keyframes wup{to{transform:none}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.devices{animation:bob 7s ease-in-out infinite}
+.btn-wa{position:relative;overflow:hidden}
+.btn-wa::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%);transform:translateX(-120%);animation:shine 5s 2.2s ease-in-out infinite;pointer-events:none}
+@keyframes shine{55%,100%{transform:translateX(120%)}}
+.meter i{transform-origin:0 50%;animation:mgrow 1.1s cubic-bezier(.2,.8,.2,1) .15s both}
+@keyframes mgrow{from{transform:scaleX(0)}}
+.js-rv .app:not(.seen) .meter i{animation-play-state:paused}
 .ck{flex:none}
 :root{color-scheme:light}
 @media (prefers-reduced-motion:reduce){.mark{background-size:100% .24em}}
@@ -1005,7 +1016,50 @@ if (!REDUCED && "IntersectionObserver" in window) {
     const sib = [...el.parentElement.children].indexOf(el);
     el.style.setProperty("--d", Math.min(sib, 5) * .09 + "s"); el.classList.add("rv"); rv.observe(el);
   });
-  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { growChart(); o.disconnect(); } }, { threshold: .4 }).observe($(".app"));
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { growChart(); $(".app").classList.add("seen"); o.disconnect(); } }, { threshold: .2 }).observe($(".app"));
+}
+
+/* ===== Animações do topo e dos preços ===== */
+if (!REDUCED) {
+  let n = 0;
+  const walk = node => [...node.childNodes].forEach(c => {
+    if (c.nodeType === 3) {
+      const f = document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(t => {
+        if (!t) return;
+        if (/^\s+$/.test(t)) f.append(" ");
+        else { const w = document.createElement("span"), s = document.createElement("span"); w.className = "w"; s.style.setProperty("--i", n++); s.textContent = t; w.append(s); f.append(w); }
+      });
+      c.replaceWith(f);
+    } else walk(c);
+  });
+  walk($(".hero h1"));
+
+  if (matchMedia("(pointer:fine)").matches) {
+    const hero = $(".hero"); let tx = 78, ty = 30, cx = 78, cy = 30, raf = 0;
+    const step = () => {
+      cx += (tx - cx) * .07; cy += (ty - cy) * .07;
+      hero.style.setProperty("--gx", cx.toFixed(2) + "%"); hero.style.setProperty("--gy", cy.toFixed(2) + "%");
+      raf = Math.abs(tx - cx) + Math.abs(ty - cy) > .05 ? requestAnimationFrame(step) : 0;
+    };
+    hero.addEventListener("pointermove", e => {
+      const b = hero.getBoundingClientRect(); tx = (e.clientX - b.left) / b.width * 100; ty = (e.clientY - b.top) / b.height * 100;
+      if (!raf) raf = requestAnimationFrame(step);
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    document.querySelectorAll(".price .big,.price .monthly").forEach(el => {
+      const m = el.innerHTML.match(/R\$ (\d+)/); if (m) el.innerHTML = el.innerHTML.replace(m[0], 'R$ <span class="cu" data-to="' + m[1] + '">0</span>');
+    });
+    new IntersectionObserver((es, o) => {
+      if (!es[0].isIntersecting) return; o.disconnect();
+      document.querySelectorAll(".cu").forEach(el => {
+        const to = +el.dataset.to, t0 = performance.now();
+        (function f(t) { const p = Math.min(1, (t - t0) / 1300); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(f); })(t0);
+      });
+    }, { threshold: .3 }).observe($(".plans"));
+  }
 }
 
 /* ===== Copiar o número ===== */
