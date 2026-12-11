@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>LILI WEB STUDIO</title>
-<meta name="claude:search" content="Página de vendas de uma agência de sites para pequenos negócios. Mostra uma animação de um pedido sendo montado no celular e chegando no WhatsApp, planos de site com pedido pelo WhatsApp e com painel de controle, simulador de economia sobre comissão, comparação antes e depois, perguntas frequentes e botões de orçamento. Visual em vermelho, amarelo e azul-marinho, com modo claro e escuro, painel de exemplo interativo e simulador de comissão.">
+<meta name="claude:search" content="Página de vendas de uma agência de sites para pequenos negócios. Mostra uma animação de um pedido sendo montado no celular e chegando no WhatsApp, planos de site com pedido pelo WhatsApp e com painel de controle, calculadora de quantos pedidos pagam o site, comparação antes e depois, perguntas frequentes e botões de orçamento. Visual em vermelho, amarelo e azul-marinho, com modo claro e escuro, painel de exemplo interativo e simulador de comissão.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Sites e painéis para deliverys, lanchonetes, adegas e distribuidoras. O cliente escolhe no site e o pedido chega pronto no seu WhatsApp. Valor fixo, sem comissão.">
 <meta property="og:title" content="LILI WEB STUDIO | Sites que vendem pelo WhatsApp">
@@ -8,7 +8,7 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://liliwebstudio.pages.dev/"><meta property="og:image" content="https://liliwebstudio.pages.dev/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="LILI WEB STUDIO: seu cardápio vira pedido pronto no WhatsApp"><meta name="twitter:image" content="https://liliwebstudio.pages.dev/og-image.png"><link rel="canonical" href="https://liliwebstudio.pages.dev/"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1F4D">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23D91E18'/%3E%3Cpath d='M22 15v28h22' fill='none' stroke='white' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;700&family=Kaushan+Script&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"LILI WEB STUDIO","url":"https://liliwebstudio.pages.dev/","description":"Criação de sites e sistemas para deliverys, adegas, distribuidoras e pequenos negócios, com pedidos pelo WhatsApp.","telephone":"+5593992172475","areaServed":"BR"}</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é a mensalidade?", "acceptedAnswer": {"@type": "Answer", "text": "Ela mantém o site no ar, cobre hospedagem e manutenção e dá direito a suporte. No plano Pro, inclui também o painel de controle e o suporte prioritário."}}, {"@type": "Question", "name": "Como o pedido chega até mim?", "acceptedAnswer": {"@type": "Answer", "text": "O cliente monta o carrinho no site e toca em enviar. Abre o WhatsApp com a mensagem pronta, com itens, quantidades, total, endereço e forma de pagamento."}}, {"@type": "Question", "name": "Vocês cobram comissão sobre as vendas?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Os valores são fixos: criação e mensalidade. O que você vende fica com você."}}, {"@type": "Question", "name": "Consigo mudar preços e produtos sozinho?", "acceptedAnswer": {"@type": "Answer", "text": "No plano Pro, sim, pelo painel. No plano Essencial, você pede os ajustes pelo WhatsApp e nós fazemos."}}, {"@type": "Question", "name": "Serve para adega e distribuidora?", "acceptedAnswer": {"@type": "Answer", "text": "Serve. Montamos o catálogo por categoria e marca, com preço por unidade ou por caixa, e o pedido segue pelo WhatsApp para você confirmar estoque e entrega."}}, {"@type": "Question", "name": "Quanto tempo leva para ficar pronto?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do tamanho do cardápio e de quando você envia o material. Combinamos o prazo no orçamento, antes de começar."}}, {"@type": "Question", "name": "E se eu quiser cancelar?", "acceptedAnswer": {"@type": "Answer", "text": "Você pode parar a mensalidade quando quiser. Conversamos sobre como fica o site e o que você pode levar com você."}}]}, {"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Planos LILI WEB STUDIO", "itemListElement": [{"@type": "Offer", "name": "Essencial", "price": "180", "priceCurrency": "BRL", "description": "Criação do site com pedido pelo WhatsApp. Mensalidade de R$ 80."}, {"@type": "Offer", "name": "Pro", "price": "300", "priceCurrency": "BRL", "description": "Site com painel de controle e suporte prioritário. Mensalidade de R$ 120."}]}]</script>
 <style>
@@ -416,6 +416,86 @@ footer a:hover{color:var(--lilac)}
 .side button b{display:grid;place-items:center}
 .res-box.save strong{font-size:2.4rem}
 .btn-wa:focus-visible,.btn-lilac:focus-visible{outline-color:var(--ink)}
+
+/* ===== Conversão: prova, preço por dia, garantias, formulário ===== */
+.micro{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.proof{border-block:1px solid var(--line);background:var(--surface)}
+.proof ul{list-style:none;margin:0;padding:16px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px 24px}
+.proof li{display:grid;gap:2px;font-size:.88rem;color:var(--muted)}
+.proof b{font:800 1.5rem/1 var(--f-display);color:var(--ink);text-transform:uppercase}
+.perday{display:block;margin-top:4px;font-size:.9rem;color:var(--muted)}
+.guar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.guar div{padding:16px 18px;border:2px solid var(--ink);border-radius:var(--r);background:var(--bg)}
+.guar b{display:block;font:700 1.25rem/1.1 var(--f-display);text-transform:uppercase;margin-bottom:4px}
+.guar span{font-size:.92rem;color:var(--muted)}
+.sim-cta{margin-top:16px;display:grid;gap:8px;justify-items:start}
+.lead-form{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:8px}
+.lead-form label{display:grid;gap:6px;font-weight:700;font-size:.9rem}
+.lead-form input,.lead-form select{min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:500 1rem var(--f-body)}
+.lead-form input:focus,.lead-form select:focus{border-color:var(--lilac);outline:none}
+.lead-form .btn{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){.proof ul{grid-template-columns:repeat(2,1fr)}.guar,.lead-form{grid-template-columns:1fr}}
+
+/* ===== Redesign: paleta fria, tipografia nova, cartões consistentes, fechamento escuro ===== */
+:root{--bg:#F5F7FB;--surface:#fff;--ink:#0B1635;--muted:#4D5778;--line:#E2E6F0;--lilac:#C4160F;--lilac-soft:#FDE9E7;--glow:rgba(255,201,38,.22);--r:16px;
+--f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--f-body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;--shadow:0 1px 2px rgba(11,22,53,.05),0 18px 40px -24px rgba(11,22,53,.28)}
+body{font-size:17px;line-height:1.6;letter-spacing:-.003em}
+h1,h2,h3{letter-spacing:-.025em}
+h1,h2{text-transform:none;font-weight:800;line-height:1.04}
+h1{font-size:clamp(2.7rem,6.4vw,4.5rem);margin:22px 0}
+h2{font-size:clamp(2rem,4.4vw,3rem)}
+h3{font-size:1.3rem;font-weight:700}
+.lead{font-size:1.12rem;line-height:1.6;max-width:58ch}
+.eyebrow{text-transform:none;letter-spacing:0;font-size:1rem;font-weight:700;color:var(--cta)}
+.brush{transform:none;box-shadow:none;border-radius:999px;background:var(--lilac-soft);color:var(--ink);font:700 .92rem var(--f-body);padding:7px 16px;border:1px solid color-mix(in srgb,var(--cta) 22%,transparent)}
+.logo{text-transform:none;font-size:1.35rem;letter-spacing:-.02em}
+.logo i{border-radius:10px;box-shadow:none;font-size:1.25rem}
+.btn{min-height:50px;border-radius:12px;padding:0 24px}
+.btn-wa,.btn-lilac,.btn-line{font:700 1rem var(--f-body);text-transform:none;letter-spacing:0}
+.btn-wa{box-shadow:0 12px 24px -12px rgba(217,30,24,.7)}
+.btn-wa:hover{box-shadow:0 16px 28px -12px rgba(217,30,24,.75)}
+.btn-wa:active{box-shadow:none}
+.btn-line{background:var(--surface);border-color:var(--line)}
+.btn-lilac{background:var(--ink);color:#fff}
+.btn-lilac:hover{box-shadow:0 14px 26px -12px rgba(11,22,53,.6)}
+.btn-sm{min-height:42px;font-size:.95rem!important}
+.top{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.nav a.l{font-weight:600}
+main>section:not(.hero){padding-block:clamp(64px,9vw,112px)}
+.head{max-width:760px;margin-bottom:44px;display:grid;gap:12px}
+.band{background:var(--surface)}
+.hero{padding-block:clamp(40px,6vw,80px) clamp(32px,4vw,56px)}
+.hero::before{opacity:.7}
+.facts li{font-size:1rem}
+.proof ul{padding:22px 0}
+.proof b{font:800 1.3rem/1.1 var(--f-display);text-transform:none;letter-spacing:-.02em}
+.ticker{display:none}
+.seg,.plan,.work,.vs-card,.guar div,.res-box,.faq details,.dash,.calc{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow)}
+.guar div{border-width:1px}
+.guar b{text-transform:none;letter-spacing:-.01em;font-size:1.15rem}
+.band .seg,.band .plan,.band .vs-card,.band .guar div{background:var(--bg)}
+.plan{padding:30px 26px}
+.plan.hot{border:2px solid var(--ink);box-shadow:0 30px 60px -32px rgba(11,22,53,.5)}
+.badge{text-transform:none;letter-spacing:0;font:700 .9rem var(--f-body);box-shadow:none;background:var(--ink);color:#fff}
+.plan .big{letter-spacing:-.03em}
+.perday{font-weight:600;color:var(--cta)}
+.work .shot{border-radius:12px}
+.faq details{padding:0;margin-bottom:10px;box-shadow:none}
+.faq summary{font-size:1.05rem}
+.faq details[open]{border-color:var(--ink)}
+.note{max-width:70ch;color:var(--muted);font-size:.95rem}
+.final{background:var(--navy);color:#fff;border:0;border-radius:28px;padding:clamp(40px,6vw,72px) clamp(24px,5vw,64px)}
+.final::before{opacity:.18}
+.final h2{color:#fff;max-width:22ch}
+.final p{color:rgba(255,255,255,.78)}
+.final .eyebrow{color:var(--yellow)}
+.final .lead-form label{color:#fff}
+.final .lead-form input,.final .lead-form select{background:#fff;color:#0B1635;border-color:transparent}
+.final .lead-form input::placeholder{color:#6b7391}
+.sim-cta{margin-top:20px}
+.lead-form input:focus,.lead-form select:focus{box-shadow:0 0 0 3px var(--yellow)}
+footer{border-top:1px solid var(--line)}
+@media(max-width:700px){h1{font-size:clamp(2.3rem,10vw,3rem)}.head{margin-bottom:32px}.cta-row .btn,.plan .btn,.final .btn,.sim-cta .btn{width:100%}.cta-row{display:grid}}
 </style>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -433,8 +513,8 @@ footer a:hover{color:var(--lilac)}
     <nav class="nav" aria-label="Seções">
       <a class="l" href="#trabalhos">Sites no ar</a>
       <a class="l" href="#para-quem">Para quem</a>
-      <a class="l" href="#planos">Planos</a>
       <a class="l" href="#painel">Painel</a>
+      <a class="l" href="#planos">Planos</a>
       <a class="l" href="#duvidas">Dúvidas</a>
       <a class="btn btn-wa btn-sm" data-wa="Olá! Vim pelo site da LILI WEB STUDIO e quero um orçamento." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Pedir orçamento</a>
       <button class="theme" id="theme" aria-label="Alternar entre tema claro e escuro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -447,16 +527,17 @@ footer a:hover{color:var(--lilac)}
   <section class="hero">
     <div class="wrap">
       <div class="hero-in">
-        <p class="brush">Pequenos negócios. Grandes resultados.</p>
+        <p class="brush">Sites para quem vende pelo WhatsApp</p>
         <h1>Seu cardápio vira <em class="mark"><b>pedido pronto</b></em> no WhatsApp.</h1>
         <p class="lead">Criamos sites para deliverys, lanchonetes, adegas e distribuidoras. O cliente escolhe no site, monta o carrinho e o pedido chega organizado na sua conversa, com itens, total, endereço e forma de pagamento.</p>
         <div class="cta-row">
           <a class="btn btn-wa" data-wa="Olá! Vim pelo site da LILI WEB STUDIO e quero um orçamento." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
           <a class="btn btn-line" href="#planos">Ver planos e preços</a>
         </div>
+        <p class="micro">Sem compromisso: você conversa, recebe o valor fechado e só segue se fizer sentido.</p>
         <ul class="facts">
           <li><svg width="18" height="18" aria-hidden="true"><use href="#ck"/></svg>Pedido formatado, sem digitar item por item</li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#ck"/></svg>Valor fixo, sem comissão sobre as vendas</li>
+          <li><svg width="18" height="18" aria-hidden="true"><use href="#ck"/></svg>Valor fixo por mês, sem surpresa no fim</li>
           <li><svg width="18" height="18" aria-hidden="true"><use href="#ck"/></svg>Feito para abrir rápido no celular</li>
           <li><svg width="18" height="18" aria-hidden="true"><use href="#ck"/></svg>Hospedagem e manutenção incluídas</li>
         </ul>
@@ -482,24 +563,14 @@ footer a:hover{color:var(--lilac)}
     </div>
   </section>
 
-  <div class="ticker" aria-hidden="true"><div class="track"><span>Delivery</span><span>Lanchonetes</span><span>Pizzarias</span><span>Adegas</span><span>Distribuidoras</span><span>Açaí e doces</span><span>Padarias</span><span>Lojas locais</span><span>Delivery</span><span>Lanchonetes</span><span>Pizzarias</span><span>Adegas</span><span>Distribuidoras</span><span>Açaí e doces</span><span>Padarias</span><span>Lojas locais</span></div></div>
+  <div class="proof"><div class="wrap"><ul>
+    <li><b>3 sites no ar</b>Você pode abrir e testar cada um</li>
+    <li><b>Pedido completo</b>Itens, total e endereço numa mensagem</li>
+    <li><b>A partir de R$ 180</b>Criação paga uma vez</li>
+    <li><b>Aprova antes de publicar</b>Teste no seu celular</li>
+  </ul></div></div>
 
-  <section id="para-quem">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Para quem</p>
-        <h2>Cada tipo de negócio vende de um jeito. O site acompanha.</h2>
-      </div>
-      <div class="segs">
-        <article class="seg glow"><span class="tag">Delivery</span><h3>Lanchonetes e hamburguerias</h3><p>Cardápio por categoria, adicionais, observações por item, entrega ou retirada e aviso automático de aberto ou fechado.</p></article>
-        <article class="seg glow"><span class="tag">Delivery</span><h3>Pizzarias e esfiharias</h3><p>Tamanhos, meio a meio com limite de sabores, combos e borda, com o total calculado antes de enviar.</p></article>
-        <article class="seg glow"><span class="tag">Bebidas</span><h3>Adegas e distribuidoras</h3><p>Catálogo por marca e categoria, preço por unidade e por caixa, mínimo de pedido e entrega combinada.</p></article>
-        <article class="seg glow"><span class="tag">Alimentação</span><h3>Açaí, doces e padarias</h3><p>Monte do seu jeito, encomendas com data e promoções do dia aparecendo na primeira tela.</p></article>
-        <article class="seg glow"><span class="tag">Comércio</span><h3>Lojas e serviços locais</h3><p>Catálogo de produtos ou serviços com botão direto para falar com você e horário de atendimento.</p></article>
-        <article class="seg glow"><span class="tag">Presença de marca</span><h3>Site de apresentação</h3><p>Para empresas e profissionais que precisam de uma página bem feita com serviços, contatos e botão de WhatsApp.</p></article>
-      </div>
-    </div>
-  </section>
+  <div class="ticker" aria-hidden="true"><div class="track"><span>Delivery</span><span>Lanchonetes</span><span>Pizzarias</span><span>Adegas</span><span>Distribuidoras</span><span>Açaí e doces</span><span>Padarias</span><span>Lojas locais</span><span>Delivery</span><span>Lanchonetes</span><span>Pizzarias</span><span>Adegas</span><span>Distribuidoras</span><span>Açaí e doces</span><span>Padarias</span><span>Lojas locais</span></div></div>
 
   <section id="trabalhos">
     <div class="wrap">
@@ -564,6 +635,23 @@ Pagamento: Pix</div>
     </div>
   </section>
 
+  <section id="para-quem">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Para quem</p>
+        <h2>Cada tipo de negócio vende de um jeito. O site acompanha.</h2>
+      </div>
+      <div class="segs">
+        <article class="seg glow"><span class="tag">Delivery</span><h3>Lanchonetes e hamburguerias</h3><p>Cardápio por categoria, adicionais, observações por item, entrega ou retirada e aviso automático de aberto ou fechado.</p></article>
+        <article class="seg glow"><span class="tag">Delivery</span><h3>Pizzarias e esfiharias</h3><p>Tamanhos, meio a meio com limite de sabores, combos e borda, com o total calculado antes de enviar.</p></article>
+        <article class="seg glow"><span class="tag">Bebidas</span><h3>Adegas e distribuidoras</h3><p>Catálogo por marca e categoria, preço por unidade e por caixa, mínimo de pedido e entrega combinada.</p></article>
+        <article class="seg glow"><span class="tag">Alimentação</span><h3>Açaí, doces e padarias</h3><p>Monte do seu jeito, encomendas com data e promoções do dia aparecendo na primeira tela.</p></article>
+        <article class="seg glow"><span class="tag">Comércio</span><h3>Lojas e serviços locais</h3><p>Catálogo de produtos ou serviços com botão direto para falar com você e horário de atendimento.</p></article>
+        <article class="seg glow"><span class="tag">Presença de marca</span><h3>Site de apresentação</h3><p>Para empresas e profissionais que precisam de uma página bem feita com serviços, contatos e botão de WhatsApp.</p></article>
+      </div>
+    </div>
+  </section>
+
   <section id="como">
     <div class="wrap">
       <div class="head">
@@ -576,96 +664,6 @@ Pagamento: Pix</div>
         <li><h3>Aprovação</h3><p>Você recebe o site para testar no celular e pede os ajustes antes de publicar.</p></li>
         <li><h3>No ar e com suporte</h3><p>Site publicado, painel liberado nos planos com sistema e ajuda pelo WhatsApp na mensalidade.</p></li>
       </ol>
-    </div>
-  </section>
-
-  <section id="planos" class="band">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Planos e preços</p>
-        <h2>Pague a criação uma vez. A mensalidade mantém tudo no ar.</h2>
-        <p class="lead">Dois planos para vender pelo WhatsApp e um para apresentar a sua marca.</p>
-      </div>
-      <div class="plans">
-        <div class="plan-wrap"><article class="plan glow">
-          <div><h3>Essencial</h3><p class="for">Para receber pedidos pelo celular sem complicação.</p></div>
-          <div class="price"><div class="big">R$ 180 <small>criação</small></div><div class="monthly">+ R$ 80 <span>por mês, para manter no ar</span></div></div>
-          <ul>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Cardápio ou catálogo por categorias</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Carrinho que envia o pedido pronto no WhatsApp</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Aberto e fechado automático pelo seu horário</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Chave Pix com botão de copiar</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Layout rápido e fácil no celular</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Hospedagem e manutenção no ar</li>
-          </ul>
-          <a class="btn btn-line" data-wa="Olá! Quero um orçamento do plano Essencial (R$ 180 + R$ 80 por mês)." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Quero este plano</a>
-        </article></div>
-
-        <div class="plan-wrap"><span class="badge">Mais completo</span><article class="plan hot glow">
-          <div><h3>Pro</h3><p class="for">Para controlar produtos, promoções e vendas sem depender de ninguém.</p></div>
-          <div class="price"><div class="big">R$ 300 <small>criação</small></div><div class="monthly">+ R$ 120 <span>por mês, com painel e suporte</span></div></div>
-          <ul>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Tudo do plano Essencial</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Painel para editar produtos, preços e disponibilidade</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Promoções por dia: você digita só a porcentagem</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Desconto por quantidade, como “leve 3 e ganhe 10%”</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Pedidos recebidos e relatório de vendas</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Controle de estoque e financeiro, conforme o seu negócio</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Suporte prioritário pelo WhatsApp</li><li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Opção de domínio próprio (.com.br)</li>
-          </ul>
-          <a class="btn btn-lilac" data-wa="Olá! Quero um orçamento do plano Pro (R$ 300 + R$ 120 por mês)." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Quero este plano</a>
-        </article></div>
-
-        <div class="plan-wrap"><article class="plan glow">
-          <div><h3>Site de apresentação</h3><p class="for">Para marcas, empresas e profissionais que querem presença profissional.</p></div>
-          <div class="price"><div class="big" style="font-size:2rem;padding-block:.35rem">Sob orçamento</div><div class="monthly"><span>valor combinado conforme o projeto</span></div></div>
-          <ul>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Página com a sua marca, serviços e diferenciais</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Botão de WhatsApp em destaque</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Endereço, horários e redes sociais</li>
-            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Aparece bem no Google e no celular</li>
-          </ul>
-          <a class="btn btn-line" data-wa="Olá! Quero um orçamento de um site de apresentação para a minha empresa." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Pedir orçamento</a>
-        </article></div>
-      </div>
-      <p class="note">A criação é paga uma vez. A mensalidade cobre hospedagem, manutenção e suporte. Domínio .com.br é opcional: R$ 50 por ano, sujeito à disponibilidade. Antes de fechar, combinamos por escrito o que está incluso em cada projeto.</p>
-    </div>
-  </section>
-
-  <section id="simulador">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Faça a conta</p>
-        <h2>Quanto você paga de comissão hoje?</h2>
-        <p class="lead">Se você vende por aplicativo de entrega, uma parte de cada venda fica com a plataforma. Mexa nos controles e compare com o valor fixo do site.</p>
-      </div>
-      <div class="calc">
-        <div class="ctrl">
-          <label for="sales">Quanto você vende por mês nesses aplicativos
-            <output id="salesOut" for="sales">R$ 8.000</output>
-            <input id="sales" type="range" min="1000" max="50000" step="500" value="8000">
-          </label>
-          <label for="rate">Comissão que você paga
-            <output id="rateOut" for="rate">12%</output>
-            <input id="rate" type="range" min="1" max="30" step="1" value="12">
-            <span class="hint">A taxa varia conforme o aplicativo e o plano. Ajuste para o seu caso.</span>
-          </label>
-        </div>
-        <div class="res"><p class="sr" role="status" id="calcSr"></p>
-          <div class="res-box"><small>Você paga de comissão por mês</small><strong id="comm">R$ 0</strong></div>
-          <div class="bars" aria-hidden="true">
-            <div class="br"><span>Comissão</span><div class="trk"><i class="c" id="bC"></i></div><b id="bCv">R$ 0</b></div>
-            <div class="br"><span>Essencial</span><div class="trk"><i id="bE"></i></div><b>R$ 80</b></div>
-            <div class="br"><span>Pro</span><div class="trk"><i id="bP"></i></div><b>R$ 120</b></div>
-          </div>
-          <div class="res-sub">
-            <div class="res-box"><small>Economia por mês com o Essencial</small><strong id="dE">R$ 0</strong></div>
-            <div class="res-box"><small>Economia em 12 meses com o Pro</small><strong id="dY">R$ 0</strong></div>
-          </div>
-          <div class="res-box save"><small id="saveLab">Diferença por mês com o Pro</small><strong id="save">R$ 0</strong></div>
-          <p class="hint" style="font-size:.82rem;color:var(--muted)">Simulação com os valores que você escolher. O site traz pedidos diretos dos seus clientes e não substitui, obrigatoriamente, os aplicativos.</p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -764,6 +762,92 @@ Pagamento: Pix</div>
     </div>
   </section>
 
+  <section id="planos" class="band">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Planos e preços</p>
+        <h2>Pague a criação uma vez. A mensalidade mantém tudo no ar.</h2>
+        <p class="lead">Dois planos para vender pelo WhatsApp e um para apresentar a sua marca.</p>
+      </div>
+      <div class="plans">
+        <div class="plan-wrap"><article class="plan glow">
+          <div><h3>Essencial</h3><p class="for">Para receber pedidos pelo celular sem complicação.</p></div>
+          <div class="price"><div class="big">R$ 180 <small>criação</small></div><div class="monthly">+ R$ 80 <span>por mês, para manter no ar</span><span class="perday">menos de R$ 3 por dia</span></div></div>
+          <ul>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Cardápio ou catálogo por categorias</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Carrinho que envia o pedido pronto no WhatsApp</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Aberto e fechado automático pelo seu horário</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Chave Pix com botão de copiar</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Layout rápido e fácil no celular</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Hospedagem e manutenção no ar</li>
+          </ul>
+          <a class="btn btn-line" data-wa="Olá! Quero um orçamento do plano Essencial (R$ 180 + R$ 80 por mês)." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Quero este plano</a>
+        </article></div>
+
+        <div class="plan-wrap"><span class="badge">Mais completo</span><article class="plan hot glow">
+          <div><h3>Pro</h3><p class="for">Para controlar produtos, promoções e vendas sem depender de ninguém.</p></div>
+          <div class="price"><div class="big">R$ 300 <small>criação</small></div><div class="monthly">+ R$ 120 <span>por mês, com painel e suporte</span><span class="perday">R$ 4 por dia, com painel e suporte</span></div></div>
+          <ul>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Tudo do plano Essencial</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Painel para editar produtos, preços e disponibilidade</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Promoções por dia: você digita só a porcentagem</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Desconto por quantidade, como “leve 3 e ganhe 10%”</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Pedidos recebidos e relatório de vendas</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Controle de estoque e financeiro, conforme o seu negócio</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Suporte prioritário pelo WhatsApp</li><li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Opção de domínio próprio (.com.br)</li>
+          </ul>
+          <a class="btn btn-lilac" data-wa="Olá! Quero um orçamento do plano Pro (R$ 300 + R$ 120 por mês)." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Quero este plano</a>
+        </article></div>
+
+        <div class="plan-wrap"><article class="plan glow">
+          <div><h3>Site de apresentação</h3><p class="for">Para marcas, empresas e profissionais que querem presença profissional.</p></div>
+          <div class="price"><div class="big" style="font-size:2rem;padding-block:.35rem">Sob orçamento</div><div class="monthly"><span>valor combinado conforme o projeto</span></div></div>
+          <ul>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Página com a sua marca, serviços e diferenciais</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Botão de WhatsApp em destaque</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Endereço, horários e redes sociais</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#ck"/></svg>Aparece bem no Google e no celular</li>
+          </ul>
+          <a class="btn btn-line" data-wa="Olá! Quero um orçamento de um site de apresentação para a minha empresa." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Pedir orçamento</a>
+        </article></div>
+      </div>
+      <div class="guar">
+        <div><b>Teste antes de publicar</b><span>Você recebe o site para usar no celular e pede ajustes antes de ir ao ar.</span></div>
+        <div><b>Sem fidelidade</b><span>Pode parar a mensalidade quando quiser. Conversamos sobre o que fica com você.</span></div>
+        <div><b>Tudo por escrito</b><span>Antes de fechar, combinamos o que está incluso em cada projeto.</span></div>
+      </div>
+      <p class="note">A criação é paga uma vez. A mensalidade cobre hospedagem, manutenção e suporte. Domínio .com.br é opcional: R$ 50 por ano, sujeito à disponibilidade. Antes de fechar, combinamos por escrito o que está incluso em cada projeto.</p>
+    </div>
+  </section>
+
+  <section id="conta">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Faça a conta</p>
+        <h2>Quantos pedidos pagam o seu site?</h2>
+        <p class="lead">Conte quanto sobra de lucro em cada pedido e veja quantos pedidos por mês cobrem a mensalidade. O resto é seu.</p>
+      </div>
+      <div class="calc">
+        <div class="ctrl">
+          <label for="profit">Lucro que sobra em cada pedido
+            <output id="profitOut" for="profit">R$ 15</output>
+            <input id="profit" type="range" min="3" max="60" step="1" value="15">
+            <span class="hint">Lucro é o que sobra depois de pagar o produto. Na dúvida, escolha um valor menor.</span>
+          </label>
+        </div>
+        <div class="res"><p class="sr" role="status" id="calcSr"></p>
+          <div class="res-box save"><small>Pedidos por mês para pagar o plano Essencial</small><strong id="nE">0</strong></div>
+          <div class="res-sub">
+            <div class="res-box"><small>Para pagar o plano Pro (mensalidade)</small><strong id="nP">0</strong></div>
+            <div class="res-box"><small>Para pagar a criação do Essencial (uma vez)</small><strong id="nC">0</strong></div>
+          </div>
+          <div class="sim-cta"><a class="btn btn-wa" id="simCta" href="https://wa.me/5593992172475" target="_blank" rel="noopener">Quero meu site recebendo pedidos</a></div>
+          <p class="hint" style="font-size:.82rem;color:var(--muted)">Conta simples: valor do plano dividido pelo lucro de cada pedido, arredondado para cima. Não é promessa de vendas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="duvidas">
     <div class="wrap">
       <div class="head">
@@ -788,7 +872,12 @@ Pagamento: Pix</div>
         <p class="eyebrow">Vamos começar</p>
         <h2>Conte como você vende hoje. Mostramos como vender mais.</h2>
         <p>A primeira conversa é pelo WhatsApp e não tem compromisso. Você sai com o plano certo e um valor fechado.</p>
-        <a class="btn btn-wa" data-wa="Olá! Vim pelo site da LILI WEB STUDIO e quero um orçamento." href="https://wa.me/5593992172475" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <form class="lead-form" id="lead" novalidate>
+          <label>Seu nome<input id="lfName" autocomplete="name" placeholder="Como posso te chamar?"></label>
+          <label>Seu negócio<select id="lfType"><option>Lanchonete ou hamburgueria</option><option>Pizzaria ou esfiharia</option><option>Adega ou distribuidora</option><option>Açaí, doces ou padaria</option><option>Loja ou serviço local</option><option>Outro</option></select></label>
+          <label>Como vende hoje<select id="lfHow"><option>Só pelo WhatsApp, digitando tudo</option><option>Por aplicativo de entrega</option><option>Instagram e WhatsApp</option><option>Ainda não vendo online</option></select></label>
+          <button class="btn btn-wa" type="submit">Enviar para o WhatsApp</button>
+        </form>
       </div>
     </div>
   </section>
@@ -802,7 +891,7 @@ Pagamento: Pix</div>
     </div>
     <div>
       <h4>Navegar</h4>
-      <ul><li><a href="#trabalhos">Sites no ar</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="#planos">Planos</a></li><li><a href="#simulador">Simulador</a></li><li><a href="#painel">Painel</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+      <ul><li><a href="#trabalhos">Sites no ar</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="#planos">Planos</a></li><li><a href="#conta">Faça a conta</a></li><li><a href="#painel">Painel</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
     </div>
     <div>
       <h4>Contato</h4>
@@ -826,6 +915,15 @@ const WA_NUMBER = "5593992172475";
 document.querySelectorAll("[data-wa]").forEach(a => {
   a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(a.dataset.wa);
 });
+document.getElementById("lead").addEventListener("submit", e => {
+  e.preventDefault();
+  const n = lfName.value.trim(), msg = "Olá! " + (n ? "Sou " + n + ". " : "") + "Meu negócio: " + lfType.value + ". Hoje vendo assim: " + lfHow.value + ". Quero um orçamento de site.";
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  track("lead_form");
+});
+/* Medição: se o Google Analytics (gtag) ou o Pixel da Meta (fbq) estiverem na página, cada clique no WhatsApp vira um evento */
+function track(where){ try{ if (window.gtag) gtag("event","whatsapp_click",{place:where}); if (window.fbq) fbq("track","Contact"); }catch(_){} }
+document.querySelectorAll("a[href*='wa.me']").forEach(a => a.addEventListener("click", () => track(a.id || a.className.split(" ")[0] || "link")));
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = s => document.querySelector(s);
 const R = v => "R$ " + v.toFixed(2).replace(".", ",");
@@ -941,28 +1039,17 @@ function pick(id) {
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => pick(b.dataset.seg)));
 pick("lanche");
 
-/* ===== Simulador de comissão ===== */
-const sales = $("#sales"), rate = $("#rate");
-let shown = { comm: 0, save: 0, dE: 0, dY: 0 }, srT;
-function srSay(c, d) { clearTimeout(srT); srT = setTimeout(() => { $("#calcSr").textContent = "Comissão de " + money0(c) + " por mês. Diferença com o Pro: " + money0(Math.max(0, d)) + " por mês."; }, 600); }
-function tween(key, el, to) {
-  if (REDUCED) { el.textContent = money0(to); shown[key] = to; return; }
-  const from = shown[key], t0 = performance.now(), dur = 380;
-  (function f(t) {
-    const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3), v = from + (to - from) * e;
-    el.textContent = money0(v); if (p < 1) requestAnimationFrame(f); else shown[key] = to;
-  })(t0);
-}
+/* ===== Quantos pedidos pagam o site ===== */
+const profit = $("#profit");
+const nPed = n => n + (n === 1 ? " pedido" : " pedidos");
 function calc() {
-  const v = Number(sales.value), r = Number(rate.value), comm = v * r / 100, diff = comm - 120;
-  $("#salesOut").textContent = money0(v); $("#rateOut").textContent = r + "%";
-  tween("comm", $("#comm"), comm);
-  $("#saveLab").textContent = diff >= 0 ? "Diferença por mês com o Pro" : "Nesse cenário a comissão é menor que a mensalidade";
-  tween("save", $("#save"), Math.max(0, diff)); tween("dE", $("#dE"), Math.max(0, comm - 80)); tween("dY", $("#dY"), Math.max(0, diff * 12)); srSay(comm, diff);
-  const mx = Math.max(comm, 120, 1); $("#bC").style.setProperty("--w", comm / mx); $("#bE").style.setProperty("--w", 80 / mx); $("#bP").style.setProperty("--w", 120 / mx); $("#bCv").textContent = money0(comm);
+  const l = Number(profit.value), e = Math.ceil(80 / l), pr = Math.ceil(120 / l), c = Math.ceil(180 / l);
+  $("#profitOut").textContent = money0(l);
+  $("#nE").textContent = nPed(e); $("#nP").textContent = nPed(pr); $("#nC").textContent = nPed(c);
+  $("#calcSr").textContent = "Com " + money0(l) + " de lucro por pedido, " + nPed(e) + " por mês pagam o plano Essencial.";
+  $("#simCta").href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent("Olá! Fiz a conta no site: com " + money0(l) + " de lucro por pedido, " + nPed(e) + " por mês pagam o plano. Quero um orçamento do meu site.");
 }
-sales.addEventListener("input", calc); rate.addEventListener("input", calc); calc();
-
+profit.addEventListener("input", calc); calc();
 
 /* ===== Painel de exemplo completo ===== */
 const tabs = document.querySelectorAll(".side button");
